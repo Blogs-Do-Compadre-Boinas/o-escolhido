@@ -197,6 +197,42 @@ body {
   border-radius: 2px;
 }
 
+.prose-editorial .video-artigo {
+  margin: 2em 0;
+}
+
+.prose-editorial .video-artigo video,
+.prose-editorial video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 2px;
+  background: #000;
+}
+
+.prose-editorial .video-artigo-embed {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 2px;
+  background: #000;
+}
+
+.prose-editorial .video-artigo-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.prose-editorial .video-artigo figcaption {
+  margin-top: 0.6rem;
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}
+
 .prose-editorial figure {
   margin: 2.4em 0;
 }

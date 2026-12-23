@@ -2,6 +2,8 @@
 import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import MusicPlayer from '../components/MusicPlayer.astro';
+import { faixas } from '../data/playlist';
 import Seo from '../components/Seo.astro';
 import { LANG_META, t, type Lang } from '../lib/i18n';
 
@@ -65,5 +67,6 @@ const strings = t(lang);
     <Header lang={lang} languageLinks={languageLinks} />
     <main id="main-content"><slot /></main>
     <Footer lang={lang} />
+    <MusicPlayer faixas={faixas} blog="o-escolhido" nome="O Escolhido" cor1="#ffd166" cor2="#b388ff" />
   </body>
 </html>
