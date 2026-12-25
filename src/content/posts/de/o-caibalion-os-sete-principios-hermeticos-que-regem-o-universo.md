@@ -9,7 +9,7 @@ tags: ["O Caibalion","Os Três Iniciados","Hermes Trismegisto","hermetismo","Wil
 cover: "/media/2026/12/Foto-1-capa-O-Caibalion.jpg"
 coverAlt: "«The Kybalion»: die sieben hermetischen Prinzipien, die das Universum regieren"
 featured: false
-author: "Redacao O Escolhido"
+author: "Redação O Escolhido"
 sources:
   - title: "Library of Congress — «The Kybalion; a study of the hermetic philosophy of ancient Egypt and Greece», by Three Initiates"
     url: "https://www.loc.gov/item/08018560"
@@ -208,12 +208,3 @@ Eines der wichtigsten Werke des westlichen Esoterismus. "
 Und dann ist da noch die Weihe, die nicht erscheint: Die Tradition schreibt Hermes Trismegistus, dem "Großen der Großen", dem "Meister der Meister", der Inspiration für all das zu.
 
 Der Leser bleibt mit dem Buch in den Händen und einer Taschenfrage zurück: Was, wenn das Universum im Standort eine Angelegenheit der Aufmerksamkeit ist? "Alles ist Geist; das Universum ist mental. " Selbst für diejenigen, die es nicht glauben, ist es eine Möglichkeit, die sich nicht schnell lösen lässt. Und es gibt schlimmere Wege, 144 Seiten durchzugehen, als es zu testen.
-
-## Zusammenfassend
-
-1. **1. Ein Buch, das 1908 mit dem Versprechen eines defekten Schlüssels veröffentlicht wurde – Der Katalog der United States Library of Congress führt die Aufzeichnung: 223 Seiten, 19 Zentimeter, Referenz BF1611.
-2. **2. Wer sind "Die Drei Initiierten"?** — Das Badana der portugiesischen Ausgabe fasst den Fall ehrlich zusammen: "Die Urheberschaft dieses Werkes, das erstmals 1908 in den Vereinigten Staaten veröffentlicht wurde, ist das Ziel...
-3. **3. Die sieben Prinzipien: die Karte des Buches** — Das zentrale Kapitel von "The Kybalion" ist das zweite und stellt eine rigorose Liste dar.
-4. **4. Das Ganze ist Geist: Mentalismus und sein Risiko** — Das erste Prinzip ist das berühmteste und das gefährlichste. "Alles ist Geist; das Universum ist mental." Der Ausdruck ist absichtlich großartig: Er sagt nicht, dass das Universum...
-5. **5. Was oben ist, ist wie das, was unten ist** — Heute gelesen, ist das Prinzip der Korrespondenz weniger eine Lehre als eine Methode.
-6. **6. Seite 30: Ursache und Wirkung und der Zufall, der nicht existiert** — Seite 30 der Albatroz-Ausgabe markiert den praktischen Wendepunkt von "The Kybalion".

@@ -9,7 +9,7 @@ tags: ["O Caibalion","Os Três Iniciados","Hermes Trismegisto","hermetismo","Wil
 cover: "/media/2026/12/Foto-1-capa-O-Caibalion.jpg"
 coverAlt: "«El Kybalion»: los siete principios herméticos que rigen el Universo"
 featured: false
-author: "Redacao O Escolhido"
+author: "Redação O Escolhido"
 sources:
   - title: "Library of Congress — «The Kybalion; a study of the hermetic philosophy of ancient Egypt and Greece», by Three Initiates"
     url: "https://www.loc.gov/item/08018560"
@@ -208,12 +208,3 @@ Una de las obras más importantes del esoterismo occidental. "
 Y luego está la dedicación que no aparece: la tradición atribuye a Hermes Trismegisto, el «Gran de los Grandes», «maestro de los maestros», la inspiración para todo esto.
 
 El lector se queda con el libro en las manos y una pregunta de bolsillo: ¿y si el Universo es, en esencia, un asunto de atención? "Todo es Mente; el Universo es Mental. " Incluso para quienes no lo creen, es una posibilidad que no se puede resolver rápidamente. Y hay peores formas de leer 144 páginas que probarlas.
-
-## En resumen
-
-1. **1. Un libro publicado en 1908 con la promesa de una llave defectuosa — El catálogo de la Biblioteca del Congreso de los Estados Unidos lleva el registro: 223 páginas, 19 centímetros, referencia BF1611.
-2. **2. ¿Quiénes son "Los Tres Iniciados"?** — El badana de la edición portuguesa resume el caso con honestidad: "La autoría de esta obra, publicada por primera vez en 1908 en Estados Unidos, es el objetivo...
-3. **3. Los siete principios: el mapa del libro** — El capítulo central de "El Kybalion" es el segundo y constituye una lista rigurosa.
-4. **4. El Todo es Mente: mentalismo y su riesgo** — El primer principio es el más famoso y el más peligroso. "Todo es Mente; el Universo es Mental." La frase es genial a propósito: no dice que el universo...
-5. **5. Lo que está arriba es como lo que está abajo** — Leído hoy, el principio de correspondencia es menos una doctrina que un método.
-6. **6. Página 30: Causa y efecto y la posibilidad que no existe** — La página 30 de la edición de Albatroz marca el punto de inflexión práctico de "El Caibalín."

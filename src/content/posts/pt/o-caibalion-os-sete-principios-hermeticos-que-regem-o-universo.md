@@ -9,7 +9,7 @@ tags: ["O Caibalion","Os Três Iniciados","Hermes Trismegisto","hermetismo","Wil
 cover: "/media/2026/12/Foto-1-capa-O-Caibalion.jpg"
 coverAlt: "«O Caibalion»: os sete princípios herméticos que regem o Universo"
 featured: false
-author: "Redacao O Escolhido"
+author: "Redação O Escolhido"
 sources:
   - title: "Library of Congress — «The Kybalion; a study of the hermetic philosophy of ancient Egypt and Greece», by Three Initiates"
     url: "https://www.loc.gov/item/08018560"
@@ -198,12 +198,3 @@ Uma das obras mais importantes do esoterismo ocidental.»
 E depois há a dedicatória que não aparece: a tradição atribui a Hermes Trismegisto, o «Grande dos Grandes», «mestre dos mestres», a inspiração de tudo isto.
 
 O leitor fica com o livro nas mãos e com uma pergunta de bolso: e se o Universo for, no fundo, uma questão de atenção? «O Todo é Mente; o Universo é Mental.» Mesmo para quem não acredita, é uma hipótese que não se deixa arrumar depressa. E há piores maneiras de passar 144 páginas do que a testá-la.
-
-## Em síntese
-
-1. **1. Um livro publicado em 1908 com a promessa de uma chave má** — O catálogo da Biblioteca do Congresso dos Estados Unidos guarda o registo: 223 páginas, 19 centímetros, cota BF1611.
-2. **2. Quem são «Os Três Iniciados»?** — A badana da edição portuguesa resume o caso com honestidade: «A autoria desta obra, publicada pela primeira vez em 1908, nos Estados Unidos, é alvo…
-3. **3. Os sete princípios: o mapa do livro** — O capítulo central de «O Caibalion» é o segundo, e constitui uma listagem rigorosa.
-4. **4. O Todo é Mente: o mentalismo e o seu risco** — O primeiro princípio é o mais famoso e o mais perigoso. «O Todo é Mente; o Universo é Mental.» A frase é grande de propósito: não diz que o universo…
-5. **5. O que está em cima é como o que está em baixo** — Lido hoje, o princípio da correspondência é menos uma doutrina do que um método.
-6. **6. A página 30: Causa e Efeito e o acaso que não existe** — A página 30 da edição da Albatroz marca o ponto de viragem prático de «O Caibalion».

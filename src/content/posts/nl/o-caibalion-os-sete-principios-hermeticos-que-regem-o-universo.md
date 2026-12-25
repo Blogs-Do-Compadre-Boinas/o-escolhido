@@ -9,7 +9,7 @@ tags: ["O Caibalion","Os Três Iniciados","Hermes Trismegisto","hermetismo","Wil
 cover: "/media/2026/12/Foto-1-capa-O-Caibalion.jpg"
 coverAlt: "«The Kybalion»: de zeven hermetische principes die het universum beheersen"
 featured: false
-author: "Redacao O Escolhido"
+author: "Redação O Escolhido"
 sources:
   - title: "Library of Congress — «The Kybalion; a study of the hermetic philosophy of ancient Egypt and Greece», by Three Initiates"
     url: "https://www.loc.gov/item/08018560"
@@ -210,12 +210,3 @@ Een van de belangrijkste werken van het westerse esoterisme. "
 En dan is er de toewijding die niet verschijnt: de traditie schrijft Hermes Trismegistus toe, de "Grote der Groten", "meester der meesters," de inspiratie voor dit alles.
 
 De lezer blijft achter met het boek in zijn handen en een kleine vraag: wat als het Universum in zijn locatie een kwestie van aandacht is? "Alles is Geest; het universum is mentaal. " Zelfs voor degenen die het niet geloven, is het een mogelijkheid die niet snel opgelost kan worden. En er zijn slechtere manieren om 144 pagina's door te bladeren dan om het te testen.
-
-## Samengevat
-
-1. **1. Een boek gepubliceerd in 1908 met de belofte van een slechte sleutel — De catalogus van de United States Library of Congress bewaart het register: 223 pagina's, 19 centimeter, referentie BF1611.
-2. **2. Wie zijn "De Drie Ingewijden"?** — De badana van de Portugese editie vat de zaak eerlijk samen: "Het auteurschap van dit werk, dat voor het eerst in 1908 in de Verenigde Staten werd gepubliceerd, is het doelwit...
-3. **3. De zeven principes: de kaart van het boek** — Het centrale hoofdstuk van "The Kybalion" is het tweede en vormt een rigoureuze lijst.
-4. **4. Het geheel is geest: mentalisme en het risico ervan** — Het eerste principe is het bekendste en het gevaarlijkste. "Alles is Geest; het universum is mentaal." De uitdrukking is expres geweldig: het zegt niet dat het universum...
-5. **5. Wat boven is, is zoals wat eronder** is — Lees je vandaag, het principe van correspondentie is minder een doctrine dan een methode.
-6. **6. Pagina 30: Oorzaak en gevolg en het toeval dat niet bestaat** — Pagina 30 van de Albatroz-editie markeert het praktische keerpunt van "The Kybalion."

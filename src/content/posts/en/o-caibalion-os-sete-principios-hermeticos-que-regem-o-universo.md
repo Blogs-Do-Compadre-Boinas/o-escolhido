@@ -9,7 +9,7 @@ tags: ["O Caibalion","Os Três Iniciados","Hermes Trismegisto","hermetismo","Wil
 cover: "/media/2026/12/Foto-1-capa-O-Caibalion.jpg"
 coverAlt: "«The Kybalion»: the seven hermetic principles that govern the Universe"
 featured: false
-author: "Redacao O Escolhido"
+author: "Redação O Escolhido"
 sources:
   - title: "Library of Congress — «The Kybalion; a study of the hermetic philosophy of ancient Egypt and Greece», by Three Initiates"
     url: "https://www.loc.gov/item/08018560"
@@ -204,12 +204,3 @@ One of the most important works of Western esotericism. "
 And then there is the dedication that does not appear: tradition attributes to Hermes Trismegistus, the "Great of the Great," "master of masters," the inspiration for all this.
 
 The reader is left with the book in their hands and a pocket question: what if the Universe is, at its core, a matter of attention? "Everything is Mind; the Universe is Mental. " Even for those who don't believe it, it's a possibility that can't be resolved quickly. And there are worse ways to go through 144 pages than to test it.
-
-## In summary
-
-1. **1. A book published in 1908 with the promise of a bad key — The catalog of the United States Library of Congress keeps the record: 223 pages, 19 centimeters, reference BF1611.
-2. **2. Who are "The Three Initiated"?** — The badana of the Portuguese edition sums up the case honestly: "The authorship of this work, first published in 1908 in the United States, is the target...
-3. **3. The seven principles: the map of the book** — The central chapter of "The Kybalion" is the second and constitutes a rigorous list.
-4. **4. The Whole is Mind: mentalism and its risk** — The first principle is the most famous and the most dangerous. "Everything is Mind; the Universe is Mental." The phrase is great on purpose: it doesn't say that the universe...
-5. **5. What is above is like what is below** — Read today, the principle of correspondence is less a doctrine than a method.
-6. **6. Page 30: Cause and Effect and the chance that does not exist** — Page 30 of the Albatroz edition marks the practical turning point of "The Kybalion."
