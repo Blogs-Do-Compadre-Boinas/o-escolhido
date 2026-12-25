@@ -101,6 +101,8 @@ La única certeza absoluta es lo que el propio libro ofrece a sus lectores: los 
 
 ## 3. Los siete principios: el mapa del libro
 
+![Una estrella de siete puntas con un sol alado — el mapa de los siete principios](/media/2026/12/caibalion-sete-principios-estrela.webp "Los siete principios herméticos")
+
 El capítulo central de "El Kaibalion" es el segundo y constituye una lista rigurosa. Siete principios, tan breves como leyes universales: mentalismo, correspondencia, vibración, polaridad, ritmo, causa y efecto, género. Cada uno encaja en una frase y luego se despliega en páginas de densa reflexión filosófica.
 
 ### La arquitectura hermética del libro
@@ -128,6 +130,8 @@ La obra nunca exige del lector un acto de fe ciega, sino que le invita a observa
 "Todo tiene polos" enseña el sutil arte de entender que el frío es solo un grado menor de calor y el miedo, un reflejo de valentía. "Todo tiene fluir y refluir" muestra cómo el ritmo regula inexorablemente las mareas y el destino de nuestras existencias.
 
 ## 4. Todo es mente: mentalismo y su riesgo
+
+![Una cabeza de perfil con un cosmos dentro — el mentalismo](/media/2026/12/caibalion-mentalismo-cabeca-cosmos.webp "Todo es mente: el universo es mental")
 
 El primer principio es el más famoso y el más peligroso. "Todo es Mente; el Universo es Mental. " La frase es genial a propósito: no dice que el universo sea una mente como la nuestra, ni que todo lo que existe esté dentro de nuestra cabeza. Dice que existe una Mente superior, que el mundo es la expresión – y que el ser humano tiene una chispa de esa Mente.
 
@@ -157,6 +161,8 @@ La creencia de que desear intensamente un resultado material prevalece sobre ley
 La verdadera maestría hermética no reside en la ilusión de controlar el cosmos desde el salón, sino en la capacidad lúcida de gobernar el propio impulso interior cuando el exterior se desmorona.
 
 ## 5. Lo que hay arriba es como lo que hay abajo
+
+![Un árbol cuyas raíces reflejan las ramas — la correspondencia](/media/2026/12/caibalion-correspondencia-arvore.webp "Lo que hay arriba es como lo que hay abajo")
 
 Leído hoy, el principio de correspondencia es menos una doctrina que un método. Un árbol y un río siguen el mismo gesto de ramificación; una familia y un país repiten las mismas reglas de tensión; Lo que disparamos a los demás suele ser lo que existe dentro de nosotros. "Lo que está dentro es como lo que está afuera" sirve para leer el mundo y, sobre todo, para leernos a nosotros.
 
@@ -190,6 +196,8 @@ Confundir la causalidad con el castigo divino o el mérito kármico es el error 
 ![Página 30: capítulo 6, Causa y efecto — fotografía del autor](/media/2026/12/Foto-4-pagina-30-Causa-e-Efeito-O-Caibalion.jpg "Página 30: capítulo 6, Causa y efecto")
 
 ## 7. ¿Por qué leer «El Kybalion» hoy
+
+![Un libro abierto con luz y estrellas que suben de las páginas](/media/2026/12/caibalion-livro-luz.webp "¿Por qué leer «El Kybalion» hoy?")
 
 Hay dos recuerdos del libro. La primera es la de los lectores del siglo XX: aquellos que la leían como un breviario del ocultismo y la pasaban de mano en mano. La segunda es para los lectores de hoy: aquellos que llegan a ella tras descubrir que la "Ley de la Atracción" no nació en el siglo XXI, ni en las estanterías de las librerías de autoayuda.
 

@@ -99,6 +99,8 @@ A única certeza absoluta é a que o próprio livro oferece aos seus leitores: o
 
 ## 3. Os sete princípios: o mapa do livro
 
+![A estrela de sete pontas com o sol alado — o mapa dos sete princípios](/media/2026/12/caibalion-sete-principios-estrela.webp "Os sete princípios herméticos")
+
 O capítulo central de «O Caibalion» é o segundo, e constitui uma listagem rigorosa. Sete princípios, curtos como leis universais: o mentalismo, a correspondência, a vibração, a polaridade, o ritmo, a causa e o efeito, o género. Cada um cabe numa frase e desdobra-se depois em páginas de densa reflexão filosófica.
 
 ### A arquitectura hermética do livro
@@ -122,6 +124,8 @@ Promete que o mundo real não é um mero caos acidental e que os mesmos padrões
 A obra nunca exige do leitor um ato de fé cega, convidando-o antes a observar atentamente os fenómenos ao seu redor. «Nada está parado; tudo se move; tudo vibra» constitui uma intuição remota que a ciência física moderna viria a confirmar com a análise da matéria. «Tudo tem polos» ensina a arte subtil de compreender que o frio é apenas um grau menor de calor e o medo um reflexo da coragem. «Tudo tem fluxo e refluxo» demonstra como o ritmo regula inexoravelmente as marés e o destino das nossas existências.
 
 ## 4. O Todo é Mente: o mentalismo e o seu risco
+
+![Cabeça de perfil com um cosmos lá dentro — o mentalismo](/media/2026/12/caibalion-mentalismo-cabeca-cosmos.webp "O Todo é Mente: o Universo é Mental")
 
 O primeiro princípio é o mais famoso e o mais perigoso. «O Todo é Mente; o Universo é Mental.» A frase é grande de propósito: não diz que o universo é uma mente como a nossa, nem que tudo o que existe está dentro da nossa cabeça. Diz que existe uma Mente maior, de que o mundo é a expressão - e que o ser humano tem uma centelha dessa Mente.
 
@@ -149,6 +153,8 @@ A crença de que desejar intensamente um resultado material anula as leis econó
 A verdadeira mestria hermética não reside na ilusão de controlar o cosmos a partir da sala de estar, mas na capacidade lúcida de governar o próprio impulso interior quando o exterior se desmorona.
 
 ## 5. O que está em cima é como o que está em baixo
+
+![Árvore com as raízes espelhadas nos ramos — a correspondência](/media/2026/12/caibalion-correspondencia-arvore.webp "O que está em cima é como o que está em baixo")
 
 Lido hoje, o princípio da correspondência é menos uma doutrina do que um método. Uma árvore e um rio obedecem ao mesmo gesto de ramificação; uma família e um país repetem as mesmas regras de tensão; aquilo que disparamos contra os outros costuma ser o que existe dentro de nós. «O que está dentro é como o que está fora» serve para ler o mundo e serve, sobretudo, para nos ler.
 
@@ -182,6 +188,8 @@ Confundir causalidade com castigo divino ou merecimento kármico é o erro clás
 ![Página 30: capítulo 6, Causa e Efeito — fotografia do autor](/media/2026/12/Foto-4-pagina-30-Causa-e-Efeito-O-Caibalion.jpg "Página 30: capítulo 6, Causa e Efeito")
 
 ## 7. Porque ler «O Caibalion» hoje
+
+![Livro aberto com luz e estrelas a sair das páginas](/media/2026/12/caibalion-livro-luz.webp "Porque ler «O Caibalion» hoje")
 
 Há duas memórias do livro. A primeira é a dos leitores do século XX: os que o leram como um breviário de ocultismo e o passaram de mão em mão. A segunda é a dos leitores de hoje: os que chegam a ele depois de descobrir que a «Lei da Atração» não nasceu no século XXI, nem nas prateleiras das livrarias de autoajuda.
 

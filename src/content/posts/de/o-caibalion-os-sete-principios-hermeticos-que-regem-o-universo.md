@@ -101,6 +101,8 @@ Die einzige absolute Gewissheit ist, was das Buch selbst seinen Lesern bietet: D
 
 ## 3. Die sieben Prinzipien: die Landkarte des Buches
 
+![Ein siebenzackiger Stern mit geflügelter Sonne — die Karte der sieben Prinzipien](/media/2026/12/caibalion-sete-principios-estrela.webp "Die sieben hermetischen Prinzipien")
+
 Das zentrale Kapitel von "Der Kaibalion" ist das zweite und stellt eine rigorose Liste dar. Sieben Prinzipien, kurz wie universelle Gesetze: Mentalismus, Korrespondenz, Schwingung, Polarität, Rhythmus, Ursache und Wirkung, Geschlecht. Jede fügt sich in einen Satz ein und entfaltet sich dann zu Seiten dichter philosophischer Reflexion.
 
 ### Die hermetische Architektur des Buches
@@ -129,6 +131,8 @@ Das Werk verlangt vom Leser niemals einen Akt blinden Glaubens, sondern lädt ih
 
 ## 4. Alles ist Geist: Mentalismus und sein Risiko
 
+![Ein Kopf im Profil mit einem Kosmos darin — Mentalismus](/media/2026/12/caibalion-mentalismo-cabeca-cosmos.webp "Alles ist Geist: das Universum ist mental")
+
 Das erste Prinzip ist das berühmteste und das gefährlichste. "Alles ist Geist; das Universum ist mental. " Der Ausdruck ist absichtlich großartig: Er sagt nicht, dass das Universum ein Geist wie der unsere ist, noch dass alles, was existiert, in unserem Kopf existiert. Es sagt, es gibt einen größeren Geist, dass die Welt der Ausdruck ist - und dass der Mensch einen Funken dieses Geistes besitzt.
 
 Das erste Kapitel dieser Schlussfolgerung handelt von mentaler Verwandlung: der Fähigkeit, Geisteszustände zu verändern, von Angst zu Mut, von Traurigkeit zu Gelassenheit durch geschulte Willenskraft zu wechseln. Hier greift "The Calibalion" New Thought auf, und hier sieht man, warum es eines seiner langlebigsten Bücher war. Ein Jahrhundert bevor Selbsthilfe zur Branche wurde, sagte das Buch bereits, dass Gedanken eine Substanz sind, die geformt werden kann.
@@ -155,6 +159,8 @@ Der Glaube, dass das intensive Verlangen nach einem materiellen Ergebnis wirtsch
 Wahre hermetische Meisterschaft liegt nicht in der Illusion, das Universum vom Wohnzimmer aus zu kontrollieren, sondern in der klaren Fähigkeit, den eigenen inneren Impuls zu steuern, wenn das Äußere zerbricht.
 
 ## 5. Was oben ist, ist wie das, was unten ist
+
+![Ein Baum, dessen Wurzeln seine Zweige spiegeln — Entsprechung](/media/2026/12/caibalion-correspondencia-arvore.webp "Was oben ist, ist wie das, was unten ist")
 
 Heute gelesen, ist das Prinzip der Korrespondenz weniger eine Lehre als eine Methode. Ein Baum und ein Fluss folgen derselben verzweigten Geste; Eine Familie und ein Land wiederholen dieselben Spannungsregeln; Was wir auf andere abfeuern, ist meistens das, was in uns selbst existiert. "Was drinnen ist, ist wie das, was draußen ist" dient dazu, die Welt zu lesen und vor allem uns zu lesen.
 
@@ -190,6 +196,8 @@ Kausalität mit göttlicher Strafe oder karmischer Verdienste zu verwechseln, is
 ![Seite 30: Kapitel 6, Ursache und Wirkung — Foto des Autors](/media/2026/12/Foto-4-pagina-30-Causa-e-Efeito-O-Caibalion.jpg "Seite 30: Kapitel 6, Ursache und Wirkung")
 
 ## 7. Warum heute «The Kybalion» lesen?
+
+![Ein aufgeschlagenes Buch mit Licht und Sternen, die aus den Seiten steigen](/media/2026/12/caibalion-livro-luz.webp "Warum heute «The Kybalion» lesen?")
 
 Es gibt zwei Erinnerungen an das Buch. Das erste ist das der Leser des 20. Jahrhunderts: jene, die es als Brevier des Okkultismus lasen und es von Hand zu Hand weitergaben. Das zweite richtet sich an die heutigen Leser: diejenigen, die es erreichen, nachdem sie entdeckt haben, dass das "Gesetz der Anziehung" weder im 21.
 

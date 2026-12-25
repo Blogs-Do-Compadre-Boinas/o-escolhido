@@ -101,6 +101,8 @@ The only absolute certainty is what the book itself offers its readers: the lips
 
 ## 3. The seven principles: the map of the book
 
+![A seven-pointed star with a winged sun — the map of the seven principles](/media/2026/12/caibalion-sete-principios-estrela.webp "The seven hermetic principles")
+
 The central chapter of "The Kaibalion" is the second and constitutes a rigorous list. Seven principles, short as universal laws: mentalism, correspondence, vibration, polarity, rhythm, cause and effect, gender. Each fits into a sentence and then unfolds into pages of dense philosophical reflection.
 
 ### The Hermetic Architecture of the Book
@@ -129,6 +131,8 @@ The work never demands from the reader an act of blind faith, instead inviting t
 
 ## 4. Everything is Mind: mentalism and its risk
 
+![A head in profile with a cosmos inside — mentalism](/media/2026/12/caibalion-mentalismo-cabeca-cosmos.webp "The All is Mind: the Universe is mental")
+
 The first principle is the most famous and the most dangerous. "Everything is Mind; the Universe is Mental. " The phrase is great on purpose: it doesn't say that the universe is a mind like ours, nor that everything that exists is inside our head. It says there is a greater Mind, that the world is the expression – and that the human being has a spark of that Mind.
 
 The first chapter of this conclusion is mental transmutation: the ability to change states of mind, to move from fear to courage, from sadness to serenity, through trained willpower. Here "The Calibalion" touches on New Thought, and here you can see why it was one of his most enduring books. A century before self-help became an industry, the book already said that thought is a substance that can be shaped.
@@ -155,6 +159,8 @@ The belief that intensely desiring a material result overrides economic or physi
 True hermetic mastery does not lie in the illusion of controlling the cosmos from the living room, but in the lucid ability to govern one's own inner impulse when the outside crumbles.
 
 ## 5. What is above is like what is below
+
+![A tree whose roots mirror its branches — correspondence](/media/2026/12/caibalion-correspondencia-arvore.webp "As above, so below")
 
 Read today, the principle of correspondence is less a doctrine than a method. A tree and a river follow the same branching gesture; a family and a country repeat the same rules of tension; What we shoot at others is usually what exists inside us. "What is inside is like what is outside" serves to read the world and, above all, to read us.
 
@@ -188,6 +194,8 @@ Confusing causality with divine punishment or karmic merit is the classic error 
 ![Page 30: chapter 6, Cause and Effect — photograph by the author](/media/2026/12/Foto-4-pagina-30-Causa-e-Efeito-O-Caibalion.jpg "Page 30: chapter 6, Cause and Effect")
 
 ## 7. Why read «The Kybalion» today
+
+![An open book with light and stars rising from its pages](/media/2026/12/caibalion-livro-luz.webp "Why read «The Kybalion» today")
 
 There are two memories of the book. The first is that of 20th-century readers: those who read it as a breviary of occultism and passed it from hand to hand. The second is for today's readers: those who reach it after discovering that the "Law of Attraction" was not born in the 21st century, nor on the shelves of self-help bookstores.
 

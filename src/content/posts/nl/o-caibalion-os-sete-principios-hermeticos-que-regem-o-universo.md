@@ -101,6 +101,8 @@ De enige absolute zekerheid is wat het boek zelf zijn lezers biedt: de lippen va
 
 ## 3. De zeven principes: de kaart van het boek
 
+![Een zevenpuntige ster met een gevleugelde zon — de kaart van de zeven principes](/media/2026/12/caibalion-sete-principios-estrela.webp "De zeven hermetische principes")
+
 Het centrale hoofdstuk van "De Kaibalion" is het tweede en vormt een rigoureuze lijst. Zeven principes, kort als universele wetten: mentalisme, correspondentie, vibratie, polariteit, ritme, oorzaak en gevolg, geslacht. Elk van hen past in een zin en ontvouwt zich vervolgens tot pagina's vol diepe filosofische reflectie.
 
 ### De hermetische architectuur van het boek
@@ -128,6 +130,8 @@ Het werk eist nooit van de lezer een daad van blind geloof, maar nodigt hen uit 
 "Alles heeft eb en vloed" laat zien hoe het ritme onstuitbaar de getijden en het lot van ons bestaan reguleert.
 
 ## 4. Alles is geest: mentalisme en het risico ervan
+
+![Een hoofd in profiel met een kosmos erin — mentalisme](/media/2026/12/caibalion-mentalismo-cabeca-cosmos.webp "Alles is geest: het universum is mentaal")
 
 Het eerste principe is het bekendste en het gevaarlijkste. "Alles is Geest; het universum is mentaal. " De uitdrukking is expres geweldig: het zegt niet dat het universum een geest is zoals de onze, noch dat alles wat bestaat zich in ons hoofd bevindt. Het zegt dat er een grotere Geest is, dat de wereld de uitdrukking is – en dat de mens een vonk van die Geest heeft.
 
@@ -159,6 +163,8 @@ De overtuiging dat het intens verlangen naar een materieel resultaat economische
 Ware hermetische beheersing ligt niet in de illusie van het beheersen van het universum vanuit de woonkamer, maar in het heldere vermogen om iemands eigen innerlijke impuls te beheersen wanneer de buitenwereld instort.
 
 ## 5. Wat boven is, is als wat beneden is
+
+![Een boom waarvan de wortels de takken spiegelen — correspondentie](/media/2026/12/caibalion-correspondencia-arvore.webp "Wat boven is, is als wat beneden is")
 
 Vandaag gelezen is het principe van correspondentie minder een doctrine dan een methode. Een boom en een rivier volgen hetzelfde vertakkende gebaar; een familie en een land herhalen dezelfde spanningsregels; Wat we op anderen afvuren is meestal wat er in ons bestaat. "Wat binnen is, is zoals wat er buiten is" dient om de wereld te lezen en, bovenal, om ons te lezen.
 
@@ -194,6 +200,8 @@ Het verwarren van causaliteit met goddelijke straf of karmische verdienste is de
 ![Pagina 30: hoofdstuk 6, Oorzaak en Gevolg — Foto door de auteur](/media/2026/12/Foto-4-pagina-30-Causa-e-Efeito-O-Caibalion.jpg "Pagina 30: hoofdstuk 6, Oorzaak en gevolg")
 
 ## 7. Waarom vandaag «The Kybalion» lezen
+
+![Een open boek met licht en sterren die uit de bladzijden opstijgen](/media/2026/12/caibalion-livro-luz.webp "Waarom vandaag «The Kybalion» lezen")
 
 Er zijn twee herinneringen aan het boek. De eerste is die van lezers uit de 20e eeuw: degenen die het als een breviarium van het occultisme lazen en het van hand tot hand doorgaven. De tweede is voor de lezers van vandaag: degenen die het bereiken nadat ze ontdekken dat de "Wet van Aantrekking" niet in de 21e eeuw is geboren, noch in de schappen van zelfhulpboekhandels.
 
